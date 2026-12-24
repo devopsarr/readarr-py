@@ -100,6 +100,13 @@ __all__ = [
     "ApiKeyError",
     "ApiAttributeError",
     "ApiException",
+    "BadRequestException",
+    "NotFoundException",
+    "UnauthorizedException",
+    "ForbiddenException",
+    "ServiceException",
+    "ConflictException",
+    "UnprocessableEntityException",
     "AddAuthorOptions",
     "AddBookOptions",
     "AllowFingerprinting",
@@ -345,6 +352,13 @@ from readarr.exceptions import ApiValueError as ApiValueError
 from readarr.exceptions import ApiKeyError as ApiKeyError
 from readarr.exceptions import ApiAttributeError as ApiAttributeError
 from readarr.exceptions import ApiException as ApiException
+from readarr.exceptions import BadRequestException as BadRequestException
+from readarr.exceptions import NotFoundException as NotFoundException
+from readarr.exceptions import UnauthorizedException as UnauthorizedException
+from readarr.exceptions import ForbiddenException as ForbiddenException
+from readarr.exceptions import ServiceException as ServiceException
+from readarr.exceptions import ConflictException as ConflictException
+from readarr.exceptions import UnprocessableEntityException as UnprocessableEntityException
 
 # import models into sdk package
 from readarr.models.add_author_options import AddAuthorOptions as AddAuthorOptions
